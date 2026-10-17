@@ -1,0 +1,686 @@
+
+/* =========================================
+   PETALPAUSE - SHARED WEBSITE STYLES
+   ========================================= */
+
+/* 1. Color palette and basic settings */
+:root {
+    --sage: #879B83;
+    --cream: #F8F5EF;
+    --rose: #D9A5A5;
+    --lavender: #B9ADD3;
+    --forest: #34483B;
+    --white: #FFFFFF;
+    --soft-green: #E8EDE5;
+    --soft-pink: #F4E6E4;
+    --shadow: 0 10px 28px rgba(52, 72, 59, 0.09);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--forest);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--lavender);
+    outline-offset: 4px;
+}
+
+/* 2. Navigation bar */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 7%;
+    background: var(--sage);
+    color: var(--white);
+}
+
+.logo,
+.footer-logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.55rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo-flower {
+    color: #F7E5BB;
+    margin-right: 5px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navigation a {
+    padding: 7px 0;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s, opacity 0.2s;
+}
+
+.navigation a:hover,
+.navigation a[aria-current="page"] {
+    border-bottom-color: var(--white);
+}
+
+.navigation a:hover {
+    opacity: 0.85;
+}
+
+/* 3. Reusable text styles */
+.eyebrow {
+    color: #62765E;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(2.4rem, 5vw, 4.4rem);
+    letter-spacing: -1.5px;
+}
+
+h1 span {
+    color: #758D70;
+    font-style: italic;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+/* 4. Buttons */
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 12px 22px;
+    border: 2px solid transparent;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-align: center;
+    transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.button-primary {
+    background: var(--forest);
+    color: var(--white);
+}
+
+.button-primary:hover {
+    background: #506B54;
+}
+
+.button-outline {
+    border-color: var(--sage);
+    background: transparent;
+    color: var(--forest);
+}
+
+.button-outline:hover {
+    background: var(--soft-green);
+}
+
+.button-light {
+    background: var(--white);
+    color: var(--forest);
+}
+
+/* 5. Home page hero */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 55px;
+    padding: 76px 7% 90px;
+}
+
+.hero-content {
+    max-width: 590px;
+}
+
+.hero-description {
+    max-width: 510px;
+    margin-top: 22px;
+    color: #59675B;
+    font-size: 1.05rem;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.hero-note {
+    margin-top: 22px;
+    color: #647365;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+.hero-image-wrap {
+    position: relative;
+}
+
+.hero-image {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    border-radius: 48% 48% 18px 18px;
+    box-shadow: var(--shadow);
+}
+
+.image-note {
+    position: absolute;
+    right: -12px;
+    bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    border-radius: 15px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.image-note span {
+    color: #A17A9C;
+    font-size: 1.8rem;
+}
+
+.image-note p {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+}
+
+/* 6. General sections */
+.section {
+    padding: 75px 7%;
+}
+
+.featured-section {
+    background: #F0EEE6;
+}
+
+.section-heading,
+.page-intro {
+    max-width: 720px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.section-heading > p:last-child,
+.page-intro > p:last-child {
+    margin-top: 14px;
+    color: #59675B;
+}
+
+/* 7. Modular grid for flower cards */
+.flower-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.flower-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0;
+    border: 1px solid rgba(135, 155, 131, 0.22);
+    border-radius: 18px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.flower-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 34px rgba(52, 72, 59, 0.15);
+}
+
+.flower-card > img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    background: var(--soft-green);
+}
+
+.card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+}
+
+.card-content h2,
+.card-content h3 {
+    margin: 8px 0 12px;
+}
+
+.card-content > p {
+    color: #59675B;
+    font-size: 0.95rem;
+}
+
+.card-content .button {
+    margin-top: auto;
+}
+
+.flower-tag {
+    display: inline-block;
+    color: #61785E;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.lavender-tag {
+    color: #77649D;
+}
+
+.rose-tag {
+    color: #A75D6A;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 10px;
+    color: #506B54;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+.center-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 38px;
+}
+
+/* 8. Purpose section */
+.purpose-section {
+    padding: 85px 7%;
+    background: var(--sage);
+    color: var(--white);
+    text-align: center;
+}
+
+.purpose-decoration {
+    margin-bottom: 12px;
+    color: #F4DCCF;
+    font-size: 2.5rem;
+}
+
+.purpose-section .eyebrow {
+    color: #F7E5BB;
+}
+
+.purpose-section h2 {
+    margin-bottom: 20px;
+}
+
+.purpose-section > p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 0 auto 28px;
+    color: #FFFFFF;
+}
+
+/* 9. Interior page heading */
+.page-intro {
+    max-width: 820px;
+    padding: 70px 22px 20px;
+}
+
+.garden-section {
+    padding-top: 30px;
+}
+
+.page-buttons {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* 10. Mood Garden */
+.mood-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 35px;
+    max-width: 1100px;
+    margin: 10px auto 55px;
+    padding: 0 24px;
+}
+
+.mood-panel,
+.mood-result {
+    padding: 32px;
+    border: 1px solid rgba(135, 155, 131, 0.25);
+    border-radius: 22px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.mood-panel h2,
+.mood-result h2 {
+    margin-bottom: 12px;
+}
+
+.mood-instruction {
+    color: #59675B;
+    font-size: 0.94rem;
+}
+
+.mood-options {
+    display: grid;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.mood-option {
+    display: grid;
+    grid-template-columns: 38px 1fr 20px;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #DCE3D8;
+    border-radius: 13px;
+    background: var(--cream);
+    color: var(--forest);
+    cursor: pointer;
+    text-align: left;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.mood-option:hover {
+    transform: translateX(3px);
+    border-color: var(--sage);
+    background: var(--soft-green);
+}
+
+.mood-symbol {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--soft-pink);
+    color: #895D75;
+    font-size: 1.3rem;
+}
+
+.option-arrow {
+    color: #61785E;
+}
+
+.mood-result[hidden] {
+    display: none;
+}
+
+.mood-result > img {
+    width: 100%;
+    height: 230px;
+    margin: 15px 0 22px;
+    border-radius: 15px;
+    object-fit: cover;
+    background: var(--soft-green);
+}
+
+.mood-result blockquote {
+    margin: 22px 0;
+    padding: 18px;
+    border-left: 4px solid var(--rose);
+    border-radius: 0 12px 12px 0;
+    background: #F9EEEA;
+    color: var(--forest);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+    font-style: italic;
+}
+
+.mood-bottom {
+    padding: 0 20px 70px;
+    text-align: center;
+}
+
+.mood-bottom p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+}
+
+/* 11. Footer */
+.site-footer {
+    padding: 38px 20px;
+    background: var(--forest);
+    color: var(--white);
+    text-align: center;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #F3DCD6;
+}
+
+.site-footer p {
+    margin-bottom: 8px;
+    color: #F0F2EB;
+    font-size: 0.9rem;
+}
+
+.site-footer .copyright {
+    margin-top: 20px;
+    color: #DCE3D8;
+    font-size: 0.8rem;
+}
+
+/* 12. Tablet and mobile responsive layout */
+@media (max-width: 900px) {
+    .site-header {
+        padding: 18px 5%;
+    }
+
+    .navigation {
+        gap: 16px;
+    }
+
+    .hero {
+        gap: 30px;
+        padding: 60px 5%;
+    }
+
+    .hero-image {
+        height: 390px;
+    }
+
+    .flower-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .section {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .mood-section {
+        gap: 20px;
+    }
+
+    .mood-panel,
+    .mood-result {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 18px 12px;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .navigation {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+    }
+
+    .navigation a {
+        font-size: 0.88rem;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 48px 6% 60px;
+    }
+
+    h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero-image {
+        height: 330px;
+    }
+
+    .image-note {
+        right: 8px;
+        bottom: 15px;
+    }
+
+    .button-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .button-group .button {
+        width: 100%;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .flower-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .flower-card > img {
+        height: 245px;
+    }
+
+    .page-intro {
+        padding: 52px 22px 20px;
+    }
+
+    .mood-section {
+        grid-template-columns: 1fr;
+        margin-top: 15px;
+        padding: 0 6%;
+    }
+
+    .mood-panel,
+    .mood-result {
+        padding: 22px;
+    }
+
+    .purpose-section {
+        padding: 65px 7%;
+    }
+
+    .page-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .page-buttons .button {
+        width: 100%;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
