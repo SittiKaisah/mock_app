@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghibli Guide - Find Your Next Magical Movie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <a href="#home" class="logo">🌿 Ghibli Guide</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#movies">Explore Movies</a>
+      <a href="#mood">Mood Finder</a>
+      <a href="#about">About</a>
+      <a href="#chat" class="nav-chat">Chat with Ghibli Guide</a>
+    </nav>
+  </header>
+ 
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Find Your Next Magical Movie</h1>
+      <p>Not sure which Studio Ghibli film to watch? Explore the films, pick your mood, or ask our friendly chatbot for a recommendation.</p>
+      <a href="#movies" class="btn">Explore Movies</a>
+      <button class="btn btn-light" onclick="openChat()">Ask Ghibli Guide</button>
+    </div>
+  </section>
+ 
+  <!-- FEATURED MOVIES (cards are made by script.js) -->
+  <section class="section" id="movies">
+    <h2>Featured Movies</h2>
+    <p class="subtitle">A few Studio Ghibli favorites to start your journey.</p>
+    <div class="movie-grid" id="movieGrid"></div>
+  </section>
+ 
+  <!-- EXPLORE BY MOOD -->
+  <section class="section alt" id="mood">
+    <h2>Explore by Mood</h2>
+    <p class="subtitle">How do you feel today? Click a mood.</p>
+    <div class="mood-buttons">
+      <button class="mood-btn" data-mood="relaxing">🍃 Relaxing</button>
+      <button class="mood-btn" data-mood="adventure">🗺️ Adventure</button>
+      <button class="mood-btn" data-mood="fantasy">✨ Fantasy</button>
+      <button class="mood-btn" data-mood="heartwarming">💛 Heartwarming</button>
+      <button class="mood-btn" data-mood="emotional">💧 Emotional</button>
+    </div>
+    <div class="mood-result" id="moodResult">Choose a mood above to see ideas.</div>
+  </section>
+ 
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <h2>About Ghibli Guide</h2>
+    <p class="about-text">Ghibli Guide is a movie discovery website with a chatbot helper. The chatbot can give spoiler-free summaries, explain characters, share facts like release years and directors, and recommend a movie that fits your mood. Its answers come from a Ghibli Movie Database that we prepared and checked.</p>
+    <div class="feature-grid">
+      <div class="feature">🎬<h3>Movie Guide</h3><p>Basic facts about Ghibli films.</p></div>
+      <div class="feature">🎯<h3>Recommendations</h3><p>Movies picked for your mood.</p></div>
+      <div class="feature">🧚<h3>Character Guide</h3><p>Who the main characters are.</p></div>
+      <div class="feature">🤫<h3>No Spoilers</h3><p>Short summaries without big secrets.</p></div>
+    </div>
+  </section>
+ 
+  <!-- CHATBOT INVITATION -->
+  <section class="section chat-section" id="chat">
+    <h2>Not sure what to watch? Ask Ghibli Guide!</h2>
+    <p>Click the chat bubble at the bottom right, or press the button below.</p>
+    <button class="btn" onclick="openChat()">Open the Chatbot</button>
+    <p class="try">Try: "Recommend a relaxing movie" &bull; "Tell me about Spirited Away" &bull; "Who is Kiki?"</p>
+  </section>
+ 
+  <footer class="footer">
+    <p>Ghibli Guide is a student project. It is not an official Studio Ghibli product.</p>
+    <p>Studio Ghibli names and characters belong to their respective rights holders.</p>
+    <p>Images: Photo by Sakina Fayyaz on Pexels.</p>
+    <p>Movie information sources: Wikipedia, Encyclopaedia Britannica, and the Ghibli Museum (Mitaka) website.</p>
+  </footer>
+ 
+  <script src="script.js"></script>
+ 
+  <!-- PASTE THE OFFICIAL BOTPRESS WEBCHAT EMBED CODE HERE (just above the closing body tag) -->
+   
+    <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/12/02/02/20261202020235-5413CG8Z.js" defer></script>
+    
+ 
+</body>
+</html>

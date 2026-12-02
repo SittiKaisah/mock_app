@@ -1,0 +1,170 @@
+GHIBLI MOVIE DATABASE
+This database is used by Ghibli Guide, a Studio Ghibli movie discovery chatbot.
+All summaries are spoiler-free.
+ 
+ABOUT STUDIO GHIBLI
+Studio Ghibli is a Japanese animation studio founded in 1985 by Hayao Miyazaki, Isao Takahata, and Toshio Suzuki. It is known for hand-drawn animation, nature themes, and strong characters.
+ 
+MOVIE 1: CASTLE IN THE SKY
+Release Year: 1986
+Director: Hayao Miyazaki
+Genres: Fantasy, Adventure
+Summary: A girl named Sheeta and a boy named Pazu search for a legendary floating island while pirates and soldiers chase them.
+Main Characters: Sheeta, Pazu, Dola, Muska
+Suggested Mood: Adventurous, exciting, classic.
+Good For: Fans of flying machines and treasure hunts.
+ 
+MOVIE 2: GRAVE OF THE FIREFLIES
+Release Year: 1988
+Director: Isao Takahata
+Genres: Drama, War
+Summary: Two siblings, Seita and Setsuko, try to survive in Japan during the final months of World War II.
+Main Characters: Seita, Setsuko
+Suggested Mood: Very sad and emotional.
+Content Note: This is a heavy and sad movie. It is not for a light mood.
+ 
+MOVIE 3: MY NEIGHBOR TOTORO
+Release Year: 1988
+Director: Hayao Miyazaki
+Genres: Fantasy, Family, Adventure
+Summary: Two sisters move to the countryside with their father and meet magical forest spirits, including a friendly creature named Totoro.
+Main Characters: Satsuki, Mei, Totoro
+Suggested Mood: Relaxing, happy, heartwarming.
+Good For: Kids, families, and anyone who wants a calm movie.
+ 
+MOVIE 4: KIKI'S DELIVERY SERVICE
+Release Year: 1989
+Director: Hayao Miyazaki
+Genres: Fantasy, Coming-of-Age
+Summary: Kiki, a young witch, leaves home to live on her own and starts a flying delivery service in a seaside town.
+Main Characters: Kiki, Jiji, Tombo
+Suggested Mood: Lighthearted, comforting, inspiring.
+Good For: Anyone starting something new or feeling homesick.
+ 
+MOVIE 5: PORCO ROSSO
+Release Year: 1992
+Director: Hayao Miyazaki
+Genres: Adventure, Comedy, Drama
+Summary: A former pilot who looks like a pig works as a bounty hunter and flies over the Adriatic Sea.
+Main Characters: Porco Rosso, Fio, Curtis, Gina
+Suggested Mood: Stylish, adventurous, nostalgic.
+ 
+MOVIE 6: WHISPER OF THE HEART
+Release Year: 1995
+Director: Yoshifumi Kondo
+Genres: Romance, Drama, Coming-of-Age
+Summary: Shizuku loves books. She meets a boy named Seiji who dreams of making violins, and she starts to write her own story.
+Main Characters: Shizuku, Seiji, Baron
+Suggested Mood: Sweet, inspiring, romantic.
+Good For: Readers, writers, and dreamers.
+ 
+MOVIE 7: PRINCESS MONONOKE
+Release Year: 1997
+Director: Hayao Miyazaki
+Genres: Fantasy, Adventure, Drama
+Summary: A young warrior named Ashitaka gets caught in a conflict between humans and the spirits of the forest.
+Main Characters: Ashitaka, San, Lady Eboshi
+Suggested Mood: Epic, emotional, thought-provoking.
+Content Note: It has more intense scenes than many other Ghibli movies.
+ 
+MOVIE 8: SPIRITED AWAY
+Release Year: 2001
+Director: Hayao Miyazaki
+Genres: Fantasy, Adventure, Coming-of-Age
+Summary: A young girl named Chihiro enters a mysterious spirit world and must find a way to save her parents and return home.
+Main Characters: Chihiro, Haku, No-Face, Yubaba
+Suggested Mood: Magical, adventurous, mysterious.
+ 
+MOVIE 9: THE CAT RETURNS
+Release Year: 2002
+Director: Hiroyuki Morita
+Genres: Fantasy, Comedy, Adventure
+Summary: A schoolgirl named Haru helps a cat and is invited to the strange Cat Kingdom.
+Main Characters: Haru, Baron, Muta
+Suggested Mood: Funny, light, short and easy to watch.
+ 
+MOVIE 10: HOWL'S MOVING CASTLE
+Release Year: 2004
+Director: Hayao Miyazaki
+Genres: Fantasy, Romance, Adventure
+Summary: Sophie, a young woman changed by a witch's curse, meets a mysterious wizard named Howl and his moving castle.
+Main Characters: Sophie, Howl, Calcifer
+Suggested Mood: Romantic, magical, adventurous.
+ 
+MOVIE 11: PONYO
+Release Year: 2008
+Director: Hayao Miyazaki
+Genres: Fantasy, Family, Adventure
+Summary: A magical goldfish named Ponyo becomes friends with a boy named Sosuke and wishes to become human.
+Main Characters: Ponyo, Sosuke
+Suggested Mood: Cute, cheerful, family-friendly.
+ 
+MOVIE 12: ARRIETTY
+Release Year: 2010
+Director: Hiromasa Yonebayashi
+Genres: Fantasy, Family, Adventure
+Summary: Arrietty is a tiny person who "borrows" small things from a human house. She meets a human boy named Sho.
+Main Characters: Arrietty, Sho, Haru
+Suggested Mood: Gentle, quiet, cozy.
+ 
+MOVIE 13: THE WIND RISES
+Release Year: 2013
+Director: Hayao Miyazaki
+Genres: Drama, Historical, Romance
+Summary: Jiro dreams of designing beautiful airplanes and follows that dream through a changing time in Japan.
+Main Characters: Jiro Horikoshi, Nahoko
+Suggested Mood: Thoughtful, emotional, inspiring.
+ 
+MOVIE 14: THE TALE OF THE PRINCESS KAGUYA
+Release Year: 2013
+Director: Isao Takahata
+Genres: Fantasy, Drama
+Summary: Based on an old Japanese folktale. A bamboo cutter finds a tiny girl inside a bamboo plant, and she grows into a young woman.
+Main Characters: Princess Kaguya, the bamboo cutter
+Suggested Mood: Beautiful, emotional, slow and artistic.
+ 
+MOVIE 15: THE BOY AND THE HERON
+Release Year: 2023
+Director: Hayao Miyazaki
+Genres: Fantasy, Adventure, Drama
+Summary: A boy named Mahito moves to the countryside during wartime and follows a talking grey heron into a strange world.
+Main Characters: Mahito, the grey heron
+Suggested Mood: Mysterious, thoughtful, dreamlike.
+ 
+LANGUAGE NOTE
+Users may ask in any language. Answer in the user's language using the facts in this database.
+Example keywords: pelikula (Tagalog for movie), pelicula (Spanish for movie), 映画 (Japanese for movie), 영화 (Korean for movie), 电影 (Chinese for movie), film (French for movie).
+ 
+RECOMMENDATION GUIDE BY MOOD
+Relaxing or calm: My Neighbor Totoro, Arrietty
+Cute and cheerful: Ponyo, The Cat Returns
+Adventure: Spirited Away, Castle in the Sky, Porco Rosso
+Romantic: Howl's Moving Castle, Whisper of the Heart
+Inspiring: Kiki's Delivery Service, The Wind Rises
+Epic: Princess Mononoke
+Emotional or sad: Grave of the Fireflies, The Tale of the Princess Kaguya
+Mysterious: The Boy and the Heron, Spirited Away
+Best for kids or families: My Neighbor Totoro, Ponyo, Kiki's Delivery Service
+Best for beginners: Spirited Away, My Neighbor Totoro, Howl's Moving Castle
+ 
+FREQUENTLY ASKED QUESTIONS
+Q: Which Ghibli movie should I watch first?
+A: Spirited Away, My Neighbor Totoro, or Howl's Moving Castle are good first choices.
+ 
+Q: Which movie is best for a sad and emotional mood?
+A: Grave of the Fireflies and The Tale of the Princess Kaguya are very emotional.
+ 
+Q: Which movie is best for children?
+A: My Neighbor Totoro, Ponyo, and Kiki's Delivery Service.
+ 
+Q: Which movies did Hayao Miyazaki direct?
+A: Castle in the Sky, My Neighbor Totoro, Kiki's Delivery Service, Porco Rosso, Princess Mononoke, Spirited Away, Howl's Moving Castle, Ponyo, The Wind Rises, and The Boy and the Heron.
+ 
+Q: Which movies did Isao Takahata direct?
+A: Grave of the Fireflies and The Tale of the Princess Kaguya.
+ 
+Q: Can you answer in my language?
+A: Yes. I understand many languages and I reply in the language you use.
+ 
+Q: Can you stream a movie for me?
+A: No. I cannot stream movies. Please check an official streaming service or cinema in your country.

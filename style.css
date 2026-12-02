@@ -1,0 +1,125 @@
+/* ---------- COLORS ---------- */
+:root {
+  --forest: #355B4A;
+  --sage: #A8B9A0;
+  --cream: #F5F1E7;
+  --beige: #DCCDB5;
+  --brown: #514638;
+}
+ 
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--cream);
+  color: var(--brown);
+  line-height: 1.6;
+}
+ 
+/* ---------- NAVBAR ---------- */
+.navbar {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 40px;
+  background: var(--forest);
+}
+.logo { color: var(--cream); font-size: 1.4rem; font-weight: bold; text-decoration: none; }
+.navbar nav a {
+  color: var(--cream); text-decoration: none; margin-left: 24px; font-size: 0.95rem;
+}
+.navbar nav a:hover { color: var(--sage); }
+.nav-chat { background: var(--sage); color: var(--forest) !important; padding: 8px 14px; border-radius: 20px; font-weight: bold; }
+.menu-toggle { display: none; background: none; border: none; color: var(--cream); font-size: 1.8rem; cursor: pointer; }
+ 
+/* ---------- HERO ---------- */
+.hero {
+  min-height: 80vh;
+  display: flex; align-items: center;
+  padding: 40px;
+  background-color: var(--forest);
+  background-image: linear-gradient(rgba(53,91,74,0.55), rgba(53,91,74,0.55)), url("images/hero.jpg");
+  background-size: cover; background-position: center;
+  color: white;
+}
+.hero-text { max-width: 600px; }
+.hero h1 { font-size: 3rem; line-height: 1.2; margin-bottom: 16px; }
+.hero p { font-size: 1.15rem; margin-bottom: 24px; }
+ 
+/* ---------- BUTTONS ---------- */
+.btn {
+  display: inline-block; cursor: pointer; border: none;
+  background: var(--beige); color: var(--brown);
+  padding: 12px 24px; border-radius: 25px;
+  font-size: 1rem; font-weight: bold; text-decoration: none;
+  margin-right: 10px; transition: transform 0.2s, background 0.2s;
+}
+.btn:hover { transform: translateY(-2px); background: var(--sage); }
+.btn-light { background: transparent; border: 2px solid white; color: white; }
+ 
+/* ---------- SECTIONS ---------- */
+.section { padding: 70px 40px; text-align: center; }
+.section.alt { background: var(--beige); }
+.section h2 { color: var(--forest); font-size: 2rem; margin-bottom: 8px; }
+.subtitle { margin-bottom: 30px; }
+ 
+/* ---------- MOVIE CARDS ---------- */
+.movie-grid {
+  display: grid; gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  max-width: 1100px; margin: 0 auto;
+}
+.movie-card {
+  background: white; border-radius: 16px; overflow: hidden; text-align: left;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12); transition: transform 0.2s;
+}
+.movie-card:hover { transform: translateY(-6px); }
+.card-top {
+  height: 150px; display: flex; align-items: center; justify-content: center;
+  font-size: 4rem;
+}
+.card-body { padding: 18px; }
+.card-body h3 { color: var(--forest); }
+.year { color: #7a6a55; font-size: 0.9rem; margin-bottom: 8px; }
+ 
+/* ---------- MOOD FINDER ---------- */
+.mood-buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 24px; }
+.mood-btn {
+  background: white; border: 2px solid var(--forest); color: var(--forest);
+  padding: 12px 22px; border-radius: 25px; font-size: 1rem; cursor: pointer;
+}
+.mood-btn:hover, .mood-btn.active { background: var(--forest); color: white; }
+.mood-result {
+  max-width: 650px; margin: 0 auto; background: white;
+  padding: 24px; border-radius: 16px; font-size: 1.05rem;
+}
+.mood-result .btn { margin-top: 14px; background: var(--forest); color: white; }
+ 
+/* ---------- ABOUT ---------- */
+.about-text { max-width: 750px; margin: 0 auto 40px; }
+.feature-grid {
+  display: grid; gap: 20px; max-width: 1000px; margin: 0 auto;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+.feature { background: var(--beige); padding: 24px; border-radius: 16px; font-size: 2rem; }
+.feature h3 { font-size: 1.1rem; color: var(--forest); margin: 8px 0 4px; }
+.feature p { font-size: 0.95rem; }
+ 
+/* ---------- CHAT SECTION ---------- */
+.chat-section { background: var(--sage); }
+.chat-section p { margin-bottom: 18px; }
+.chat-section .btn { background: var(--forest); color: white; margin: 0; }
+.try { margin-top: 20px; font-style: italic; }
+ 
+/* ---------- FOOTER ---------- */
+.footer { background: var(--brown); color: var(--cream); text-align: center; padding: 24px; font-size: 0.85rem; }
+ 
+/* ---------- PHONE SCREENS ---------- */
+@media (max-width: 768px) {
+  .navbar { padding: 14px 20px; flex-wrap: wrap; }
+  .menu-toggle { display: block; }
+  #navLinks { display: none; width: 100%; flex-direction: column; margin-top: 10px; }
+  #navLinks.open { display: flex; }
+  .navbar nav a { margin: 8px 0; }
+  .hero h1 { font-size: 2.1rem; }
+  .section { padding: 50px 20px; }
+}
